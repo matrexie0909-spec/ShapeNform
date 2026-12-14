@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin — Shape &amp; Form</title>
+<link rel="stylesheet" href="assets/vendor/bootstrap6/css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="announce">Shape &amp; Form · Store administration</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Administration">
+    <div class="container d-flex flex-wrap gap-3">
+      <a class="navbar-brand d-flex align-items-center gap-3 fw-semibold" href="index.html"><span class="brand-mark" aria-hidden="true">S</span> Shape &amp; Form</a>
+      <div class="d-flex flex-wrap align-items-center gap-3 ms-auto">
+        <a class="btn-text" href="#inventory">Inventory</a><a class="btn-text" href="#orders">Orders</a><a class="btn-outline theme-secondary btn-sm" href="index.html">View store</a>
+        <button class="btn-icon" type="button" id="themeToggle" aria-label="Toggle color mode"><span class="theme-icon-light">☀</span><span class="theme-icon-dark">☾</span></button>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="section" id="main">
+  <div class="container">
+    <p class="eyebrow fs-sm fg-primary mb-3">Store management</p>
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-4 mb-6">
+      <div><h1 class="fs-3xl fw-bold mb-2">Admin dashboard</h1><p class="fg-2 mb-0">Manage your collection, inventory and demo orders.</p></div>
+      <button id="exportSales" class="btn-outline theme-secondary" type="button">Export sales CSV</button>
+    </div>
+    <p class="fs-sm fg-3">Local demonstration only — no secure admin login or server. Inventory starts at 10 units per original product (sample quantities).</p>
+    <div id="metrics" class="admin-metrics mb-8"></div>
+    <section id="inventory" class="mb-9">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-5">
+        <div><p class="eyebrow fs-xs fg-primary mb-2">Collection</p><h2 class="fs-2xl fw-bold mb-0">Inventory</h2></div>
+        <button class="btn-solid theme-primary" id="newProduct" type="button">+ Add product</button>
+      </div>
+      <div class="surface surface-pad">
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-4"><label for="inventorySearch" class="fw-semibold fs-sm">Search products</label><input class="form-control" style="max-width:20rem" type="search" id="inventorySearch" placeholder="Name or design…"></div>
+        <div class="table-responsive"><table class="table align-middle admin-table"><thead><tr><th>Product</th><th>Design</th><th>Price</th><th>Stock</th><th>Status</th><th>Action</th></tr></thead><tbody id="inventoryRows"></tbody></table></div>
+        <p class="fs-sm fg-2 mb-0" id="adminNotice" role="status"></p>
+      </div>
+    </section>
+    <section id="orders">
+      <p class="eyebrow fs-xs fg-primary mb-2">Transactions</p><h2 class="fs-2xl fw-bold mb-5">Orders &amp; sales</h2>
+      <div class="surface surface-pad"><div class="table-responsive"><table class="table align-middle admin-table"><thead><tr><th>Order / date</th><th>Items</th><th>Payment</th><th>Total</th><th>Status</th></tr></thead><tbody id="orderRows"></tbody></table></div><p class="fg-2 fs-sm mb-0">Cancelled orders restore the items to inventory and are excluded from sales totals.</p></div>
+    </section>
+  </div>
+</main>
+<dialog class="drawer drawer-end" id="productEditor" aria-labelledby="editTitle">
+  <div class="drawer-header"><h2 class="drawer-title" id="editTitle">Edit product</h2><button class="btn-close" type="button" data-bs-dismiss="drawer" aria-label="Close"></button></div>
+  <div class="drawer-body">
+    <form id="productForm" class="vstack gap-4">
+      <label class="form-label">Name<input class="form-control" id="editName" required maxlength="100"></label>
+      <label class="form-label">Design<select class="form-control" id="editCategory"><option>Vases &amp; Mugs</option><option>Versatile</option><option>Intricate</option><option>Abstract</option><option>Bust Sculptures</option></select></label>
+      <label class="form-label">Price (₱)<input type="number" class="form-control" id="editPrice" min="1" step="0.01" required></label>
+      <label class="form-label">Stock quantity<input type="number" class="form-control" id="editStock" min="0" step="1" required></label>
+      <label class="form-label">Size<input class="form-control" id="editSize" required maxlength="40"></label>
+      <label class="form-label">Product image<select class="form-control" id="editImage"><option value="img/vaser.png">Ridge vase</option><option value="img/driftwood.jpg">Tranquility</option><option value="img/mug.jpg">Marl mug</option><option value="img/flax.jpg">Flax mug</option><option value="img/ember.jpg">Ember glass</option><option value="img/crate.jpg">Ring of Fate</option><option value="img/pitch.png">Pitch sculpture</option><option value="img/byo.jpg">BYO</option></select></label>
+      <label class="form-label">Description<textarea class="form-control" id="editDescription" rows="4" required maxlength="600"></textarea></label>
+      <label class="form-field"><input class="check" type="checkbox" id="editNew"> New arrival</label>
+      <label class="form-field"><input class="check" type="checkbox" id="editSale"> Sale collection</label>
+      <button class="btn-solid theme-primary" type="submit">Save product</button>
+      <button class="btn-text" type="button" data-bs-dismiss="drawer">Cancel</button>
+    </form>
+  </div>
+</dialog>
+<footer class="site-footer bg-2 py-7"><div class="container d-flex justify-content-between flex-wrap gap-4"><p class="fg-3 fs-xs mb-0">&copy; <span data-year>2026</span> Shape &amp; Form</p><a href="index.html" class="fg-2 fs-sm">Back to storefront</a></div></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

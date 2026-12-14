@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape & Form</title>
+<meta name="description" content="Commerce is a free Bootstrap 6 online store template with a filterable product grid, product detail page and a multi-step checkout.">
+<!-- Bootstrap 6, bundled in assets/vendor/bootstrap6 (version in the JS bundle header). To load it from jsDelivr instead, replace both paths below with https://cdn.jsdelivr.net/npm/bootstrap@VERSION/dist/... -->
+<link rel="stylesheet" href="assets/vendor/bootstrap6/css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="visually-hidden-focusable btn-solid theme-primary m-3" href="#main">Skip to main content</a>
+
+<div class="announce">
+  Free shipping over ₱1,000 &middot; <a href="#">30-day returns</a>
+</div>
+
+<header class="site-header">
+  <nav class="navbar lg:navbar-expand" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3 fw-semibold" href="index.html">
+        <span class="brand-mark" aria-hidden="true">S</span> Shape & Form
+      </a>
+
+      <dialog class="drawer drawer-end" tabindex="-1" id="navDrawer" aria-labelledby="navDrawerLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navDrawerLabel">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body mb-3 lg:mb-0">
+          <ul class="nav navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                Collections
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+              </button>
+              <div class="menu">
+                <a class="menu-item" href="#shop">New arrivals</a>
+                <a class="menu-item" href="#shop">Best sellers</a>
+                <a class="menu-item" href="#shop">Versatile</a>
+                <a class="menu-item" href="#shop">Vases & Mugs</a>
+                <hr class="menu-divider">
+                <a class="menu-item" href="#shop">Sale</a>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Product page</a></li>
+            <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+            <li class="nav-item"><a class="nav-link" href="admin.html">Admin</a></li>
+            <li class="nav-item"><a class="nav-link" href="#journal">Look</a></li>
+          </ul>
+        </div>
+      </dialog>
+
+      <div class="d-flex align-items-center gap-3 ms-auto">
+        <button class="btn-icon" type="button" data-bs-toggle="drawer" data-bs-target="#searchDrawer" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 4 4" stroke-linecap="round"/></svg>
+        </button>
+        <button class="btn-icon" type="button" id="themeToggle" aria-label="Toggle color mode">
+          <svg class="theme-icon-light" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3.25"/><path d="M8 1v1.5M8 13.5V15M15 8h-1.5M2.5 8H1m11-4-1 1M5 11l-1 1m0-8 1 1m6 6 1 1"/></svg>
+          <svg class="theme-icon-dark" width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/></svg>
+        </button>
+        <button class="btn-icon" type="button" data-bs-toggle="drawer" data-bs-target="#cartDrawer" aria-label="Open cart (0 items)">
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 2h1.6l1.7 8.2h7.3l1.4-6H4.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="13.5" r="1.1"/><circle cx="12" cy="13.5" r="1.1"/></svg>
+          <span class="badge theme-primary ms-1">0</span>
+        </button>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Open navigation">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero pt-7">
+    <div class="container">
+      <div class="row align-items-center g-7">
+        <div class="lg:col-6">
+          <span class="badge badge-subtle theme-primary mb-5">Handcrafted · Build your Own</span>
+          <h1 class="hero-title fs-6xl fw-bold mb-5">Your vision, etched in reality</h1>
+          <p class="hero-lede fs-lg fg-2 mb-7">
+            Find the perfect sculptural piece that would
+            certainly elevate any space of your choosing.
+          </p>
+          <div class="d-flex flex-wrap gap-4 mb-7">
+            <a class="btn-solid theme-primary btn-lg" href="#shop">Shop the collection</a>
+            <a class="btn-outline theme-secondary btn-lg" href="product.html">See a product page</a>
+          </div>
+          <div class="d-flex align-items-center gap-4 flex-wrap">
+            <div class="stars" role="img" aria-label="Rated 4.9 out of 5">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg>
+            </div>
+            <p class="fs-sm fg-2 mb-0"><strong class="fg-1">4.9</strong> from 2,180 reviews</p>
+          </div>
+        </div>
+        <div class="lg:col-6">
+          <div class="row g-4">
+            <div class="col-7">
+              <div class="ph ph-3x4 rounded-6"><img src="img/ember.jpg" alt="A copper kettle on a stovetop" width="700" height="933" loading="eager"></div>
+            </div>
+            <div class="col-5">
+              <div class="ph ph-1x1 rounded-6 mb-4"><img src="img/pitch.png" alt="Folded linen textiles" width="500" height="500" loading="eager"></div>
+              <div class="ph ph-1x1 rounded-6"><img src="img/vaser.png" alt="Stoneware bowls stacked" width="500" height="500" loading="eager"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <section class="pb-12">
+    <div class="container">
+      <div class="trust">
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1.5 4.5h9v7h-9zM10.5 7h2.6l1.4 2v2.5h-4" stroke-linejoin="round"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="11.5" cy="12" r="1.2"/></svg>
+          <div><p class="fw-semibold fs-sm mb-1">Free shipping over ₱1,000</p><p class="fg-3 fs-xs mb-0">2–4 working days, tracked</p></div>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 8A6 6 0 1 1 8 2v3" stroke-linecap="round"/><path d="m5.5 2 2.5 3-2.5 2" stroke-linejoin="round"/></svg>
+          <div><p class="fw-semibold fs-sm mb-1">30-day returns</p><p class="fg-3 fs-xs mb-0">No questions, prepaid label</p></div>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1.5 2.5 4v4c0 3.2 2.3 5.6 5.5 6.5 3.2-.9 5.5-3.3 5.5-6.5V4z" stroke-linejoin="round"/><path d="m6 8 1.5 1.5L10.5 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><p class="fw-semibold fs-sm mb-1">5-year guarantee</p><p class="fg-3 fs-xs mb-0">Repairs before replacements</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section pt-0">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-4 mb-6">
+        <div>
+          <p class="eyebrow fs-sm fg-primary mb-3">Collections</p>
+          <h2 class="fs-3xl fw-bold mb-0">Shop by design</h2>
+        </div>
+        <a class="btn-text" href="#shop">All collections →</a>
+      </div>
+      <div class="row g-4">
+        <div class="sm:col-6 lg:col-3"><a class="cat-tile" href="#shop"><div class="ph ph-4x3"><img src="img/flax.jpg"></div><span class="cat-tile-label">Versatile</span></a></div>
+        <div class="sm:col-6 lg:col-3"><a class="cat-tile" href="#shop"><div class="ph ph-4x3"><img src="img/pitch.png"></div><span class="cat-tile-label">Intricate</span></a></div>
+        <div class="sm:col-6 lg:col-3"><a class="cat-tile" href="#shop"><div class="ph ph-4x3"><img src="img/vaser.png"></div><span class="cat-tile-label">Vases & Mugs</span></a></div>
+        <div class="sm:col-6 lg:col-3"><a class="cat-tile" href="#shop"><div class="ph ph-4x3"><img src="img/crate.jpg"></div><span class="cat-tile-label">Abstract</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="section bg-2" id="shop">
+    <div class="container">
+      <div class="mb-7">
+        <p class="eyebrow fs-sm fg-primary mb-3">Shop</p>
+        <h2 class="fs-3xl fw-bold mb-3">Everything in stock</h2>
+        <p class="fg-2 mb-0">What we've got for you as of latest stock listings.</p>
+      </div>
+
+      <div class="row g-6">
+
+        <!-- Filters -->
+        <aside class="lg:col-3">
+          <div class="filter-rail">
+            <div class="filter-group">
+              <h3>Max price</h3>
+              <div class="form-range" data-bs-bubble>
+                <input type="range" class="form-range-input" id="priceRange" min="240" max="1350" step="1" value="1350" aria-label="Maximum price">
+              </div>
+              <p class="fs-xs fg-3 mb-0">Up to <strong class="fg-1" id="priceOut">₱1,350</strong></p>
+            </div>
+
+            <div class="filter-group">
+              <h3>Designs</h3>
+              <select class="form-control" id="categoryFilter" aria-label="Sculpture category"><option value="">All designs</option></select>
+            </div>
+
+            <div class="filter-group">
+              <h3>Availability</h3>
+              <div class="form-field mb-3">
+                <input type="checkbox" class="check" id="fStock" checked>
+                <label for="fStock">In stock</label>
+              </div>
+              <button type="button" class="btn-text" id="resetFilters">Reset filters</button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Grid -->
+        <div class="lg:col-9">
+          <div class="d-flex flex-wrap align-items-center gap-3 mb-5">
+            <p id="productCount" class="fs-sm fg-2 mb-0 me-auto" aria-live="polite"></p><button class="btn-outline theme-secondary btn-sm" id="favoritesFilter" type="button" aria-pressed="false">Saved items</button>
+          </div>
+
+          <div class="row g-5" id="productGrid"></div>
+          <p id="noProducts" class="fg-2 mt-5" hidden>No products match these filters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section">
+    <div class="container">
+      <div class="section-narrow text-center mb-9">
+        <p class="eyebrow fs-sm fg-primary mb-3">Reviews</p>
+        <h2 class="fs-3xl fw-bold mb-0">What people keep saying</h2>
+      </div>
+      <div class="row g-5">
+        <div class="md:col-4">
+          <figure class="surface surface-pad">
+            <div class="stars mb-4" role="img" aria-label="5 out of 5"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg></div>
+            <blockquote class="mb-5">"The care sculpture has been displayed on my nightstand every morning for two years. Still looks better than the day it arrived."</blockquote>
+            <figcaption class="d-flex align-items-center gap-4">
+              <span class="avatar"><span class="avatar-initials">RK</span></span>
+              <span><span class="d-block fw-semibold fs-sm">Rachel K.</span><span class="d-block fg-3 fs-xs">Verified buyer</span></span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="md:col-4">
+          <figure class="surface surface-pad">
+            <div class="stars mb-4" role="img" aria-label="5 out of 5"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg></div>
+            <blockquote class="mb-5">"I chipped a vase and they sent a replacement plus a repair kit for the set. That's not normal any more."</blockquote>
+            <figcaption class="d-flex align-items-center gap-4">
+              <span class="avatar"><span class="avatar-initials">DM</span></span>
+              <span><span class="d-block fw-semibold fs-sm">Daniel M.</span><span class="d-block fg-3 fs-xs">Verified buyer</span></span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="md:col-4">
+          <figure class="surface surface-pad">
+            <div class="stars mb-4" role="img" aria-label="4 out of 5"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.5 1.9 4 4.35.6-3.15 3.05.76 4.35L8 11.45 4.14 13.5l.76-4.35L1.75 6.1 6.1 5.5z"/></svg></div>
+            <blockquote class="mb-5">"Delivery took a day longer than promised, but the product was worth all the wait."</blockquote>
+            <figcaption class="d-flex align-items-center gap-4">
+              <span class="avatar"><span class="avatar-initials">SO</span></span>
+              <span><span class="d-block fw-semibold fs-sm">Sofia O.</span><span class="d-block fg-3 fs-xs">Verified buyer</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section class="section bg-2" id="journal">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-4 mb-6">
+        <div>
+          <p class="eyebrow fs-sm fg-primary mb-3">Look:</p>
+          <h2 class="fs-3xl fw-bold mb-0">Care, and Repair</h2>
+        </div>
+      </div>
+      <div class="row g-5">
+        <div class="md:col-4">
+          <article class="surface lift h-100 overflow-hidden">
+            <div class="ph ph-16x9"><img src="img/clean.jpg"></div>
+            <div class="surface-pad">
+              <span class="chip mb-4">All products</span>
+              <h3 class="fs-lg fw-semibold mb-3">Cleaning pieces to make them shine better</h3>
+              <p class="fg-2 fs-sm mb-0">Cool water, and no other cleaning products to protect the coating.</p>
+            </div>
+          </article>
+        </div>
+        <div class="md:col-4">
+          <article class="surface lift h-100 overflow-hidden">
+            <div class="ph ph-16x9"><img src="img/repair.jpg"></div>
+            <div class="surface-pad">
+              <span class="chip mb-4">Repair</span>
+              <h3 class="fs-lg fw-semibold mb-3">Perfectly Imperfect</h3>
+              <p class="fg-2 fs-sm mb-0">A chipped rim is not the end. We offer to repair any piece.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section">
+    <div class="container">
+      <div class="section-narrow text-center">
+        <p class="eyebrow fs-sm fg-primary mb-3">Newsletter</p>
+        <h2 class="fs-3xl fw-bold mb-4">First look at new drops</h2>
+        <p class="fs-lg fg-2 mb-7">One email a month. Restocks, seconds sales, and nothing else.</p>
+        <form class="vstack gap-4" id="newsletterForm" data-demo-form novalidate>
+          <div class="form-control form-adorn">
+            <div class="form-adorn-icon">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="1.5"/><path d="m2 4 6 4.5L14 4"/></svg>
+            </div>
+            <input type="email" class="form-ghost" placeholder="you@example.com" aria-label="Email address" required>
+          </div>
+          <div><button class="btn-solid theme-primary" type="submit" data-done-text="Subscribed ✓">Subscribe</button></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer bg-2 pt-12 pb-7">
+  <div class="container">
+    <div class="row g-7 mb-9">
+      <div class="lg:col-4">
+        <a class="navbar-brand d-inline-flex align-items-center gap-3 fw-semibold mb-4" href="index.html">
+          <span class="brand-mark" aria-hidden="true">S</span> Shape & Form
+        </a>
+        <p class="fg-2 fs-sm mb-0" style="max-width:22rem">Your vision, etched in reality.</p>
+      </div>
+      <div class="col-6 lg:col-2">
+        <h3 class="fs-sm fw-semibold mb-4">Shop</h3>
+        <ul class="vstack gap-3 fs-sm list-unstyled mb-0">
+          <li><a class="fg-2" href="#shop">All products</a></li>
+          <li><a class="fg-2" href="#shop">New arrivals</a></li>
+          <li><a class="fg-2" href="#shop">Sale</a></li>
+          <li><a class="fg-2" href="#" >Gift cards</a></li>
+        </ul>
+      </div>
+      <div class="col-6 lg:col-2">
+        <h3 class="fs-sm fw-semibold mb-4">Help</h3>
+        <ul class="vstack gap-3 fs-sm list-unstyled mb-0">
+          <li><a class="fg-2" href="#">Shipping</a></li>
+          <li><a class="fg-2" href="#">Returns</a></li>
+          <li><a class="fg-2" href="#">Track order</a></li>
+          <li><a class="fg-2" href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 lg:col-2">
+        <h3 class="fs-sm fw-semibold mb-4">About</h3>
+        <ul class="vstack gap-3 fs-sm list-unstyled mb-0">
+          <li><a class="fg-2" href="#">Our makers</a></li>
+          <li><a class="fg-2" href="#journal">Look</a></li>
+          <li><a class="fg-2" href="#">Repairs</a></li>
+          <li><a class="fg-2" href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="col-6 lg:col-2">
+        <h3 class="fs-sm fw-semibold mb-4">Legal</h3>
+        <ul class="vstack gap-3 fs-sm list-unstyled mb-0">
+          <li><a class="fg-2" href="#">Privacy</a></li>
+          <li><a class="fg-2" href="#">Terms</a></li>
+          <li><a class="fg-2" href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-4 pt-5">
+      <p class="fg-3 fs-xs mb-0">&copy; <span data-year>2026</span> Shape & Form</p>
+      <p class="fg-3 fs-xs mb-0">Built with Bootstrap 6.0.0-alpha1</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Search drawer -->
+<dialog class="drawer drawer-top" tabindex="-1" id="searchDrawer" aria-labelledby="searchDrawerLabel">
+  <div class="drawer-header">
+    <h5 class="drawer-title" id="searchDrawerLabel">Search</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+  </div>
+  <div class="drawer-body">
+    <div class="form-control form-adorn mb-5">
+      <div class="form-adorn-icon">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 4 4" stroke-linecap="round"/></svg>
+      </div>
+      <input type="search" class="form-ghost" placeholder="Search products…" aria-label="Search products">
+    </div>
+    <div id="searchResults" class="vstack gap-3 mb-5" aria-live="polite"></div><p class="eyebrow fs-xs fg-3 mb-3">Popular</p>
+    <div class="d-flex flex-wrap gap-3">
+      <a class="chip" href="#shop">Versatile</a>
+      <a class="chip" href="#shop">Vases & Mugs</a>
+      <a class="chip" href="#shop">Bust Sculptures</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- Cart drawer -->
+<dialog class="drawer drawer-end" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+  <div class="drawer-header">
+    <h5 class="drawer-title" id="cartDrawerLabel">Your cart (0)</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+  </div>
+  <div class="drawer-body"><div id="cartContent"></div>
+  </div>
+</dialog>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
